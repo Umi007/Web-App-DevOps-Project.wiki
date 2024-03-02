@@ -1,0 +1,5 @@
+1. Created the local working directory named ```aks-terraform``` with two modules inside, ```networking-module``` & ```aks-cluster-module```.
+2. Defined the networking module input variables in A new file ```variables.tf```, which included ```resource_group_name```, ```location```, and ```vnet_address_space``` for the VNet.
+3. Created the ```main.tf``` configuration file, and defined essential networking resources for AKS cluster. These included ```aks-vnet```, ```control-plane-subnet```, ```worker-node-subnet```, and ```aks-nsg```. 
+4. Created the ```outputs.tf``` file, where a few important output variables where defined for later use. These included ```vnet_id```, ```control_plane_subnet_id```, ```worker_node_subnet_id```, ```networking_resource_group_name```, ```aks_nsg_id```.
+5. Initialised the Networking module by running ```terraform init``` in the CLI.
